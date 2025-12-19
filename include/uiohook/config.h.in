@@ -1,0 +1,24 @@
+/*
+ * freeuiohook: Cross-platform userland keyboard and mouse hooking
+ * Copyright (C) 2025 freeuiohook Contributors
+ *
+ * This file is part of freeuiohook.
+ *
+ * SPDX-License-Identifier: MIT
+ */
+
+#ifndef _UIOHOOK_CONFIG_H
+#define _UIOHOOK_CONFIG_H
+
+/* Version information */
+#define UIOHOOK_VERSION_MAJOR @PROJECT_VERSION_MAJOR@
+#define UIOHOOK_VERSION_MINOR @PROJECT_VERSION_MINOR@
+#define UIOHOOK_VERSION_PATCH @PROJECT_VERSION_PATCH@
+#define UIOHOOK_VERSION_STRING "@PROJECT_VERSION@"
+
+/* Platform detection */
+#cmakedefine UIOHOOK_PLATFORM_WINDOWS
+#cmakedefine UIOHOOK_PLATFORM_DARWIN
+#cmakedefine UIOHOOK_PLATFORM_X11
+
+#endif /* _UIOHOOK_CONFIG_H */
